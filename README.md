@@ -37,6 +37,7 @@ O projeto considera a linhagem histórica BAA + NBA, tratando as duas competiç�
 
 
 Como executar o projeto
+
 -Instale o R e o RStudio.
 
 -Instale os pacotes necessários utilizados no código.
